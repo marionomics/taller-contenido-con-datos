@@ -41,7 +41,7 @@ Lo que queremos de verdad no es hacer contenido: es conseguir clientes de forma 
 **Tu tarea para antes del Día 2:** pasa tu Instagram a cuenta profesional. Instagram solo empieza a contar tus números a partir del día en que cambias; cada semana que esperas son datos que no vas a recuperar.
 
 - 📱 [Cómo crear tu Instagram y pasarlo a cuenta profesional](paginas/cuenta-profesional-instagram.md) — paso a paso con fotos, y cuál te conviene: Creador o Empresa.
-- 📝 [Notas del Día 1](paginas/notas-del-taller.md)
+- 📝 [Notas del Día 1](paginas/dia-1.md) — las cinco lecciones con sus ejercicios, un ejemplo resuelto y lo que traes al Día 2.
 
 ### Día 2 · Sábado 28 de noviembre — El algoritmo, tus ganchos y tus primeros formatos
 

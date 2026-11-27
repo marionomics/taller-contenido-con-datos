@@ -6,77 +6,8 @@ Lo que vemos en cada sesión, para que lo repases en casa. Las voy completando c
 
 ## Día #1: Qué es contenido... y cómo comenzar a hacerlo
 
-Lo que queremos realmente no es hacer contenido. Lo que quieres es generar _leads_ para tu negocio de manera consistente. Así que tenemos que comenzar con eso.
-¿Qué es un _lead_? es alguien a quien puedes contactar para ofrecer tus servicios o productos. Pero hay un trecho muy importante que va desde tener un _lead_ a tener _leads_ enganchados. Un _lead_ enganchado es alguien a quien puedes contactar, pero que ha demostrado de alguna manera que está dispuesto o dispuesta a ser nuestro cliente.
-Eso quiere decir que lo que sea que hagamos para obtener _leads_ debe de generar suficientes _leads_ enganchados para que valga la pena nuestro esfuerzo.
+Las notas completas del Día 1, con los ejercicios de clase, están en su propia página: [Día 1 · Qué es el contenido y cómo empezar a hacerlo](dia-1.md).
 
-### Qué es el contenido
-
-Existen 4 formas principales en las que podemos obtener _leads_:
-- Podemos hacer contacto cálido con personas que ya nos conocen.
-- Podemos hacer contacto en frío con personas que no nos conocen.
-- Podemos hacer contenido.
-- O podemos hacer publicidad para llegar a las personas que no nos conocen de manera masiva.
-
-Así se vería una organización de las formas en las que podemos conseguir _leads_:
-
-|                | Te conocen      | No te conocen    |
-| :------------- | --------------- | ---------------- |
-| **1 a 1**      | Contacto cálido | Contacto en frío |
-| **1 a muchos** | Contenido       | Publicidad       |
-
-Cada uno de estos 4 mecanismos de obtención de _leads_ tiene sus propias características y ninguna es inherentemente mejor que las demás.
-
-De forma muy (muy) breve: 
-- Para hacer contacto cálido con las personas que ya conoces uno a uno, abres tu teléfono y vas con tus contactos a los mensajes directos: "Hola! estoy muy emocionado porque estoy haciendo esto... si conoces a alguien que le interese, mándalo conmigo."
-- Para hacer contacto en frío, es muy parecido al contacto en cálido, sólo que antes de decirles lo que estás ofreciendo, les tienes que explicar cómo estás notando los problemas que tienen y cómo los podrías ayudar a solucionarlos.
-- Y la publicidad pagada son anuncios en todos los medios que existen ya para eso: radio, televisión, volantes, espectaculares, búsquedas en Google y ads en redes sociales.
-
-El contenido es un medio que para mi es muy especial. Si lo haces bien, una sola pieza de contenido te puede traer cientos de _leads_ a lo largo del tiempo. Pero hay algo más importante y valioso sobre hacer contenido: es una gran forma de encontrar **los mensajes que resuenan a tus clientes**. Lo más importante es estar atento a esos mensajes y saberlos encontrar.
-
-De eso se trata este taller.
-### Hay 2 tipos de contenido: Educación vs entretenimiento
-La mayoría de las personas piensa que contenido se trata de hacer videos graciosos o bailes en TikTok.
-Nada más lejos de la verdad.
-Los videos y el contenido gracioso es parte del contenido de entretenimiento. En este tipo de piezas de contenido vas a encontrar:
-- Chistes.
-- Chismes.
-- Bailes.
-- Música y letras de música.
-- Juegos.
-- Y básicamente todo el contenido que no está dirigido a **enseñar** algo a quien lo ve.
-
-Por supuesto, tú puedes decidir hacer una pieza de contenido de entretenimiento, pero al final terminar educando si en el proceso la persona que lo ve acaba aprendiendo algo. Y al contrario, puedes planear una pieza educativa que acaba entreteniendo más de lo que educa.
-
-Muchas personas planean su estrategia de contenido haciendo un porcentaje de él como entretenimiento y otro porcentaje de educación. La lógica que siguen es que el contenido es la puerta de entrada a nuestras redes y la educación va para algunos de los que ya vieron nuestro contenido de entretenimiento.
-
-En mi experiencia, esto no funciona.
-
-La razón por la que muchas personas planean así su contenido es porque:
-- Notan que el entretenimiento se suele hacer "viral".
-- Y están basados en cómo funcionaban antes las redes, cuando los seguidores importaban. La idea era que con el entretenimiento te siguieran y luego de ahí mandar la educación a tus seguidores.
-
-Pero, como lo veremos más adelante, hoy en día el algoritmo no funciona así.
-
-Lo que ahora hace el algoritmo es que si estás interesado en educación, te manda más educación. Si estás interesado en entretenimiento, te manda entretenimiento.
-
-### Y si tu intención es hacer que las personas lleguen a tu contenido y te compren... lo que quieres hacer es educar
-
-Imagina que estás en tu teléfono escroleando y te aparece el video más aburrido que te puedas imaginar.
-
-No es una persona atractiva, ni modelo de revista. Su voz es la más monótona que te puedas imaginar, la iluminación es mala, el sonido tiene eco y el fondo se ve sucio.
-
-Pero te dice los pasos exactos que tienes que tomar para quitarte el dolor de espalda que te ha estado molestando por dos semanas seguidas.
-
-¿Te quedas a verlo hasta el final?
-
-Yo pensaría que sí. Al menos hasta que deje de hablar sobre cómo solucionar tu problema.
-
-Y aquí está la clave de la lección de hoy: lo que te ayuda a captar la atención no es que "sea divertido". Lo que hace que captes la atención es que sea **relevante**. El contenido de entretenimiento sirve si tú cobras por entretener: si eres músico, standupero o incluso futbolista. Para el resto de nosotros, nuestro trabajo es educar.
-
-Así que probablemente te preguntarás ¿y cómo sé lo que es relevante o no para mis clientes? Esto es lo mejor de todo: no tienes que adivinar: simplemente usaremos datos y estadística para encontrarlo.
-
-Así que si estás preparado, nos vemos en las siguientes ediciones.
 ## Día #2: El algoritmo, el swipe file y estructuras básicas para publicar
 ¡Hola!
 Te doy la bienvenida al día 2 de nuestro taller de **estrategia de contenido basada en datos**. Espero que sea para ti una gran experiencia.
