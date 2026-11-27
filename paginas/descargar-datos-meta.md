@@ -1,12 +1,18 @@
-[← Volver a los recursos](../README.md)
+[← Volver a la página del taller](../README.md)
 
 # Cómo descargar tus datos de Meta Business Suite
 
 **Por qué importa:** Instagram te enseña cuántos me gusta tuvo cada publicación, pero no te deja compararlas entre sí. Al bajarlas a un archivo puedes ordenarlas, ver cuáles van al doble de tu promedio y descubrir qué tienen en común.
 
-Se hace desde la computadora, en [business.facebook.com](https://business.facebook.com). Te toma 3 minutos.
+Se hace desde la computadora, en [business.facebook.com](https://business.facebook.com), la herramienta gratis de Meta para manejar tu Instagram y tu Facebook desde un solo lugar. Te toma 3 minutos.
 
 ---
+
+## Antes de empezar: conecta tu Instagram
+
+Entra a [business.facebook.com](https://business.facebook.com) con tu cuenta de Facebook. Si tu Instagram ya aparece arriba a la izquierda, junto a tu página, sáltate al paso 1.
+
+Si no aparece, ve a **Configuración** y busca la opción para **conectar tu cuenta de Instagram**; te pedirá iniciar sesión en Instagram para confirmar que es tuya. Tu Instagram tiene que ser cuenta profesional; si todavía no lo es, [aquí está cómo cambiarla](cuenta-profesional-instagram.md).
 
 ## 1. Entra a Estadísticas → Contenido
 

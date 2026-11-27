@@ -1,4 +1,4 @@
-[← Volver a los recursos](../README.md)
+[← Volver a la página del taller](../README.md)
 
 # Notas del taller
 
@@ -177,4 +177,4 @@ Pero desde antes de mandarlo, yo ya sabía que le iba a ir bien:
 
 **Próximamente:** el resto del Día 2 (ganchos probados y formatos para publicar), Día 3 (Business Suite y cómo usar las estadísticas para encontrar tus publicaciones ganadoras) y Día 4 (cómo usar IA y calendarizar tus publicaciones con tu voz).
 
-[← Volver a los recursos](../README.md)
+[← Volver a la página del taller](../README.md)

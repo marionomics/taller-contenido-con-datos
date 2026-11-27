@@ -1,4 +1,4 @@
-[← Volver a los recursos](../README.md)
+[← Volver a la página del taller](../README.md)
 
 # Cómo llenar tu Registro y bajarlo para la IA
 
@@ -34,4 +34,4 @@ Con la pestaña **Publicaciones** abierta, ve a **Archivo → Descargar → Valo
 
 ---
 
-[← Volver a los recursos](../README.md)
+[← Volver a la página del taller](../README.md)

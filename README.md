@@ -1,90 +1,114 @@
 <p align="center"><img src="img/logo.png" alt="marionomics.com" width="220"></p>
 
-# Taller Contenido con Datos · Recursos
+# Taller de Estrategia de Contenido Basada en Datos
 
-Todo lo del taller en un solo lugar. Cada botón descarga o abre el recurso directo, sin pasos de más.
+**27 de noviembre al 5 de diciembre** · viernes de 6 a 9 p. m. y sábados de 10 a 1.
 
-El método tiene cuatro pasos: **publicar → medir → encontrar tus mejores publicaciones → repetir lo que funciona.** Cada recurso de esta página resuelve uno.
-
----
-
-## Empieza aquí (30 minutos)
-
-Hazlo en este orden. Cada paso deja listo el siguiente: sin datos no hay Registro, y sin Registro el sistema de IA no sabe qué repetir.
-
-1. Pon tu Instagram en cuenta profesional y vincúlalo a Meta Business Suite → [pasos con fotos](paginas/cuenta-profesional-instagram.md).
-2. Descarga el CSV de tus publicaciones de los últimos 90 días → [pasos con fotos](paginas/descargar-datos-meta.md).
-3. Crea tu copia del Registro de campañas y pega tus datos → [pasos con fotos](paginas/llenar-registro.md).
-4. Copia las plantillas de Canva del taller.
-5. Instala el sistema de IA en Claude y haz la entrevista de voz → [guía de instalación](descargas/guia-instalacion.pdf).
-6. (Opcional) Configura una palabra clave en ManyChat (viene en la Guía de herramientas).
+¡Hola! Aquí vive todo lo del taller: las notas de cada sesión, las guías paso a paso y lo que te puedes descargar. Guarda esta página en tus favoritos, porque vamos a regresar a ella en cada sesión.
 
 ---
 
-## Recursos
+## Si nunca habías usado GitHub, lee esto primero
 
-### 📱 Tu Instagram en cuenta profesional
-Sin cuenta profesional Instagram no te enseña tus números, y empieza a contar hasta el día en que cambias. Cómo crear tu cuenta, pasarla a Creador o Empresa (y cuál te conviene) y dónde ver tus estadísticas.
+GitHub es una página donde la gente guarda y comparte archivos. Yo la uso para tener todo el taller en un solo lugar. **No necesitas crear una cuenta ni instalar nada**: con abrir el enlace basta.
 
-**[Ver los pasos con fotos](paginas/cuenta-profesional-instagram.md)**
+Tres cosas para no perderte:
 
-### 🤖 Sistema de IA para escribir tus publicaciones
-Una skill para Claude que te entrevista para aprender cómo hablas, escribe las publicaciones de tu semana con tu voz y aprende de tu Registro qué te funciona. Funciona con la cuenta gratis de Claude.
-
-**[⬇️ Descargar el sistema (ZIP)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/contenido-con-datos.zip)** · **[📄 Guía de instalación (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-instalacion.pdf)**
-
-Sube el ZIP tal cual a Claude, sin descomprimirlo. Si quieres ver qué hay adentro, está en la carpeta [skill-contenido-con-datos](skill-contenido-con-datos).
-
-### 📊 Registro de campañas
-Pegas tus datos y te marca tus outliers (las publicaciones que van al doble de tu mediana) y calcula el retorno de tus anuncios. Trae un ejemplo de una panadería para que veas cómo se ve lleno.
-
-**[📋 Hacer mi copia del Registro](https://docs.google.com/spreadsheets/d/1TWUgTiTfYqtHqzzHHxjtPCQacDAhNwETWPGReMGbhL8/copy)** · [Cómo llenarlo](paginas/llenar-registro.md)
-
-### 🎣 101 ganchos
-La primera línea decide si alguien se detiene. 101 plantillas en 11 tipos, cada una con un ejemplo de un negocio pequeño.
-
-**[Ver los 101 ganchos](paginas/101-ganchos.md)**
-
-### 🎨 Plantillas de Canva
-22 diseños listos para tus publicaciones. Abre la que quieras y usa "Usar plantilla" para tener tu propia copia.
-
-<!-- PENDIENTE: enlace para compartir la carpeta "Plantillas para alumnos" de Canva -->
-**Enlace en camino.**
-
-### 🧰 Guía de herramientas
-Las herramientas gratis y de paga para cada paso, por nivel (básico, intermedio y experto), con lo mínimo para configurarlas.
-
-**[📄 Descargar la guía (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-herramientas.pdf)**
+- **Lo que estás leyendo es la página principal del taller.** Si al entrar ves arriba una lista de carpetas (`descargas`, `img`, `paginas`…), ignórala y baja hasta este texto. Esas carpetas son donde guardo los archivos; todo lo que necesitas tiene su enlace aquí abajo.
+- **Los enlaces que dicen ⬇️ Descargar te bajan el archivo directo** a tu celular o computadora. Los demás abren una guía con fotos en esta misma página.
+- **Cada guía tiene arriba un enlace que dice "← Volver a la página del taller"** y te regresa aquí.
 
 ---
 
-## Notas del taller
+## Para qué es este taller
 
-Lo que vemos en cada sesión, para repasarlo en casa: **[leer las notas](paginas/notas-del-taller.md)** (las voy completando conforme avanza el taller).
+Seguramente ya te dijeron que para crecer tu negocio "tienes que estar en redes". Y seguramente también te ofrecieron la otra salida: pagar publicidad.
+
+La publicidad funciona. El problema es pagarla a ciegas. Hay negocios que gastan decenas de miles de pesos en anuncios sin saber todavía qué mensaje le importa a su cliente, y el resultado es caro y casi siempre decepcionante.
+
+El contenido resuelve eso al revés. Cada publicación es un experimento gratis: le preguntas a tu audiencia qué le interesa y ella te contesta con sus vistas, sus guardados y sus mensajes. **Tus números te dicen qué repetir**, y cuando un día decidas pagar publicidad, la vas a poner detrás de lo que ya probaste que funciona.
+
+De eso se trata: publicar, medir, encontrar tus mejores publicaciones y repetir lo que funciona. Un día por paso.
 
 ---
 
-## Paso a paso
+## El taller, día por día
 
-- [Cómo descargar tus datos de Meta Business Suite](paginas/descargar-datos-meta.md) (5 pasos con capturas)
-- [Cómo llenar tu Registro y bajarlo para la IA](paginas/llenar-registro.md) (4 pasos con capturas)
+### Día 1 · Viernes 27 de noviembre — Qué es contenido y cómo empezar a hacerlo
+
+Lo que queremos de verdad no es hacer contenido: es conseguir clientes de forma constante. Vemos las cuatro formas de conseguirlos, por qué el contenido es la única que te deja descubrir qué le importa a tu cliente sin pagar, y por qué para vender lo que funciona es **enseñar** y no entretener.
+
+**Tu tarea para antes del Día 2:** pasa tu Instagram a cuenta profesional. Instagram solo empieza a contar tus números a partir del día en que cambias; cada semana que esperas son datos que no vas a recuperar.
+
+- 📱 [Cómo crear tu Instagram y pasarlo a cuenta profesional](paginas/cuenta-profesional-instagram.md) — paso a paso con fotos, y cuál te conviene: Creador o Empresa.
+- 📝 [Notas del Día 1](paginas/notas-del-taller.md)
+
+### Día 2 · Sábado 28 de noviembre — El algoritmo, tus ganchos y tus primeros formatos
+
+Cómo decide Instagram a quién mostrarle lo que publicas, por qué conviene hablar siempre de lo mismo y de dónde sacar ideas sin quedarte en blanco. Armamos tu *swipe file* (tu colección de ideas que ya le funcionaron a otros) y escribes tus primeras publicaciones.
+
+- 🎣 [Los 101 ganchos](paginas/101-ganchos.md) — la primera línea decide si alguien se detiene. 101 plantillas con ejemplos de negocios pequeños.
+- 🎨 **Plantillas de Canva** — 22 diseños listos. Abre la que quieras y usa "Usar plantilla" para tener tu propia copia. <!-- PENDIENTE: enlace para compartir la carpeta "Plantillas para alumnos" de Canva --> *Enlace en camino.*
+- 🧰 [⬇️ Descargar la Guía de herramientas (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-herramientas.pdf) — qué usar en cada paso, por nivel: básico (gratis, desde el celular), intermedio y experto.
+- 📝 [Notas del Día 2](paginas/notas-del-taller.md)
+
+### Día 3 · Viernes 4 de diciembre — Tus estadísticas y tus publicaciones ganadoras
+
+Para este día ya llevas una semana publicando y ya hay números. Los bajamos a un archivo, los pegamos en el Registro de campañas y encontramos tus *outliers*: las publicaciones que van al doble de tu promedio. Esas son las que vas a estudiar y repetir. Para este día conviene traer computadora.
+
+- 📥 [Cómo descargar tus datos de Meta Business Suite](paginas/descargar-datos-meta.md) — 5 pasos con fotos.
+- 📊 [📋 Hacer mi copia del Registro de campañas](https://docs.google.com/spreadsheets/d/1TWUgTiTfYqtHqzzHHxjtPCQacDAhNwETWPGReMGbhL8/copy) — trae un ejemplo de una panadería para que veas cómo se ve lleno.
+- 🧮 [Cómo llenar tu Registro y bajarlo para la IA](paginas/llenar-registro.md) — 4 pasos con fotos.
+
+### Día 4 · Sábado 5 de diciembre — La IA escribe tu semana con tu voz
+
+Instalamos un sistema de IA que te entrevista para aprender cómo hablas, escribe las publicaciones de tu semana con tu voz y aprende de tu Registro qué te funciona. Sales con tu semana escrita y programada. Funciona con la cuenta gratis de Claude.
+
+- 🤖 [⬇️ Descargar el sistema de IA (ZIP)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/contenido-con-datos.zip) — súbelo tal cual a Claude, sin abrirlo ni descomprimirlo.
+- 📄 [⬇️ Descargar la guía de instalación (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-instalacion.pdf) — de cero a tu primera tanda en 25 minutos.
 
 ---
 
-## Comunidad y clases
+## Para seguir después del taller
 
 ### 💬 Grupo de WhatsApp
-Comparte tus publicaciones y tus números con otros empresarios del taller y recibe ideas antes de publicar.
+Comparte tus publicaciones y tus números con los demás del taller y recibe ideas antes de publicar.
 
 <!-- PENDIENTE: enlace de invitación al grupo -->
-**Enlace en camino.**
+*Enlace en camino.*
 
 ### 🎓 Clases en línea de marionomics.com
-Tu acceso a las clases en línea para seguir aprendiendo a tu ritmo después del taller.
+Tu acceso a las clases en línea para seguir aprendiendo a tu ritmo.
 
 <!-- PENDIENTE: enlace o instrucciones de acceso -->
-**Acceso en camino.**
+*Acceso en camino.*
 
 ---
 
-Taller Contenido con Datos · [marionomics.com](https://marionomics.com)
+## Lo que me suelen preguntar antes de empezar
+
+**"¿Tengo que pagar algo?"**
+No. Todo lo del taller funciona con planes gratis: Instagram, Meta Business Suite, Canva, Google Sheets y Claude. En la Guía de herramientas te marco qué cosas de paga valen la pena después, cuando tu negocio ya las necesite.
+
+**"¿Necesito computadora?"**
+Para los Días 1 y 2 te basta el celular. Para el 3 y el 4 conviene una computadora, porque vamos a trabajar con archivos y la pantalla grande ayuda mucho.
+
+**"Nunca he hecho contenido y me da pena salir en video."**
+No necesitas salir en video ni bailar. Lo que mejor vende es enseñarle algo útil a tu cliente, y eso se puede hacer con una foto y un buen texto. Empezamos por ahí.
+
+**"Me perdí, no encuentro algo."**
+Regresa a esta página: todo está aquí. Y si de plano no lo encuentras, pregúntalo en el grupo de WhatsApp. Si te pasó a ti, seguro le pasó a alguien más.
+
+---
+
+Taller de Estrategia de Contenido Basada en Datos · [marionomics.com](https://marionomics.com)
+
+<details>
+<summary>¿Qué hay en las carpetas?</summary>
+
+- `paginas/` — las guías paso a paso y las notas de cada sesión.
+- `descargas/` — los archivos que te descargas desde esta página.
+- `img/` — las fotos de las guías.
+- `skill-contenido-con-datos/` — lo que va adentro del sistema de IA, por si te da curiosidad verlo. No necesitas abrirlo.
+
+</details>

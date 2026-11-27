@@ -1,8 +1,8 @@
-[← Volver a los recursos](../README.md)
+[← Volver a la página del taller](../README.md)
 
 # Cómo crear tu Instagram y pasarlo a cuenta profesional
 
-**Por qué importa:** todo el taller se apoya en tus números: qué publicación llegó a más gente, cuál hizo que te escribieran, cuál conviene repetir. Una cuenta personal de Instagram no te enseña esos números ni te deja descargarlos. Una **cuenta profesional** sí, y además es la única que se conecta a Meta Business Suite, de donde sale el archivo que pegas en tu Registro.
+**Por qué importa:** todo el taller se apoya en tus números: qué publicación llegó a más gente, cuál hizo que te escribieran, cuál conviene repetir. Una cuenta personal de Instagram no te enseña esos números ni te deja descargarlos. Una **cuenta profesional** sí, y además es la única con la que más adelante (en el Día 3) vas a poder bajar tus números a un archivo para compararlos.
 
 Hay que hacerlo cuanto antes por una razón: **Instagram empieza a contar desde el día en que cambias**. Lo que publicaste antes de ese día no tiene estadísticas. Cada semana que pasas en cuenta personal son datos que ya no vas a recuperar.
 
@@ -63,12 +63,12 @@ Una recomendación antes de empezar: si ya tienes un Instagram personal, abre un
 
 ### ¿Creador o Empresa?
 
-Las dos son cuentas profesionales: las dos tienen estadísticas, se conectan a Meta Business Suite, permiten anuncios y sirven para todo lo del taller. La diferencia está en algunas herramientas extra. Elige la que te acomode; puedes cambiar de una a otra cuando quieras desde **Tipo de cuenta y herramientas**.
+Las dos son cuentas profesionales: las dos tienen estadísticas, permiten anuncios y sirven para todo lo del taller. La diferencia está en algunas herramientas extra. Elige la que te acomode; puedes cambiar de una a otra cuando quieras desde **Tipo de cuenta y herramientas**.
 
 | | **Creador** | **Empresa** |
 |---|---|---|
 | Estadísticas de tus publicaciones | ✅ | ✅ |
-| Meta Business Suite (programar y descargar datos) | ✅ | ✅ |
+| Programar publicaciones y descargar tus datos (lo vemos en el Día 3) | ✅ | ✅ |
 | Anuncios | ✅ | ✅ |
 | Botones de contacto en el perfil | Correo y teléfono | Llamar, correo, cómo llegar (con tu dirección) y botones como reservar o pedir |
 | Tienda o catálogo de productos en Instagram | — | ✅ |
@@ -119,8 +119,8 @@ En la computadora, entra a **Configuración**. Si tu cuenta ya es profesional, e
 
 ---
 
-## Último paso: conéctala a Meta Business Suite
+## Y ya
 
-Entra a [business.facebook.com](https://business.facebook.com) con tu cuenta de Facebook. Si tu Instagram no aparece arriba a la izquierda junto a tu página, ve a **Configuración** y busca la opción para **conectar tu cuenta de Instagram**; te pedirá iniciar sesión en Instagram para confirmar. Una vez conectada, ya puedes programar publicaciones y descargar tus datos.
+Con esto tu cuenta empieza a juntar datos desde hoy. Publica como siempre durante la semana: en el Día 3 bajamos esos números a un archivo y los usamos para encontrar tus mejores publicaciones.
 
-**Siguiente:** [descarga tus datos de Meta Business Suite →](descargar-datos-meta.md)
+[← Volver a la página del taller](../README.md)

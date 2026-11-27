@@ -1,4 +1,4 @@
-[← Volver a los recursos](../README.md)
+[← Volver a la página del taller](../README.md)
 
 # 101 ganchos para tus publicaciones
 
@@ -158,4 +158,4 @@ Un gancho es la primera línea de tu publicación (o los primeros 3 segundos de 
 
 ---
 
-[← Volver a los recursos](../README.md)
+[← Volver a la página del taller](../README.md)
