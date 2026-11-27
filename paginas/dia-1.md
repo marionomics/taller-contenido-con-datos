@@ -381,6 +381,7 @@ Mañana, sábado de 9:00 a 12:00, vemos el algoritmo, el *swipe file* con 101 ga
 - [ ] Tus nueve publicaciones marcadas con E, T o X, y cuántas E tienes (lección 1.3).
 - [ ] Tu lista de diez preguntas de clientes, con sus palabras y tres estrellas (lección 1.4).
 - [ ] Tus cinco mensajes cálidos enviados: cuántos contestaron y cuántos te recomendaron (lección 1.5).
+- [ ] Tu Instagram ya en **cuenta profesional**. Instagram solo empieza a contar tus números desde el día en que cambias, así que hazlo hoy. Toma unos 5 minutos: [aquí está el paso a paso](cuenta-profesional-instagram.md).
 
 Antes de irte, únete al grupo de WhatsApp del taller. Ahí vamos a compartir avances entre sesiones, y es el lugar para preguntar si algo de hoy no te quedó claro.
 

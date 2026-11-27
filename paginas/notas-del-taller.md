@@ -18,7 +18,7 @@ Cuando salió TikTok, las reglas de las redes sociales cambiaron por completo. D
 
 Llegó la pandemia, la gente tenía tiempo y la creatividad estaba al tope. Nació una generación de creadores de contenido.
 
-Y entre todos ellos se me ocurrió subir un video y ver que llegó a 440 mil vistas en muy pocos días. Tuve varias piezas de contenido virales de esas épocas, pero ninguna de ellas realmente me llevó ningún cliente ni los llevó a mi newsletter. ¿Por qué? Porque básicamente todo lo que hacía ese contenido era entretenimiento. Peor aún: la razón por la que era viral es porque las personas en la sección de comentarios se estaban peleando entre si sobre capitalismo vs socialismo. Un desastre.
+Ayer te conté lo que me pasó en esa época: un video con 440 mil vistas que no me trajo un solo cliente.
 
 Pero eso me enseñó a entender el algoritmo.
 ### ¿Qué es y cómo funciona el algoritmo?
