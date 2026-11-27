@@ -12,7 +12,7 @@ El método tiene cuatro pasos: **publicar → medir → encontrar tus mejores pu
 
 Hazlo en este orden. Cada paso deja listo el siguiente: sin datos no hay Registro, y sin Registro el sistema de IA no sabe qué repetir.
 
-1. Pon tu Instagram en cuenta profesional y vincúlalo a Meta Business Suite.
+1. Pon tu Instagram en cuenta profesional y vincúlalo a Meta Business Suite → [pasos con fotos](paginas/cuenta-profesional-instagram.md).
 2. Descarga el CSV de tus publicaciones de los últimos 90 días → [pasos con fotos](paginas/descargar-datos-meta.md).
 3. Crea tu copia del Registro de campañas y pega tus datos → [pasos con fotos](paginas/llenar-registro.md).
 4. Copia las plantillas de Canva del taller.
@@ -22,6 +22,11 @@ Hazlo en este orden. Cada paso deja listo el siguiente: sin datos no hay Registr
 ---
 
 ## Recursos
+
+### 📱 Tu Instagram en cuenta profesional
+Sin cuenta profesional Instagram no te enseña tus números, y empieza a contar hasta el día en que cambias. Cómo crear tu cuenta, pasarla a Creador o Empresa (y cuál te conviene) y dónde ver tus estadísticas.
+
+**[Ver los pasos con fotos](paginas/cuenta-profesional-instagram.md)**
 
 ### 🤖 Sistema de IA para escribir tus publicaciones
 Una skill para Claude que te entrevista para aprender cómo hablas, escribe las publicaciones de tu semana con tu voz y aprende de tu Registro qué te funciona. Funciona con la cuenta gratis de Claude.
