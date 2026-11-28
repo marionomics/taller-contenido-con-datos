@@ -51,7 +51,7 @@ Cómo decide Instagram a quién mostrarle lo que publicas, por qué conviene hab
 - 🎣 [Los 101 ganchos](paginas/101-ganchos.md) — la primera línea decide si alguien se detiene. 101 plantillas con ejemplos de negocios pequeños.
 - 🤖 [El prompt para hacer crecer tus ganchos](paginas/prompt-ganchos.md) — le pegas a tu IA un gancho que viste y te devuelve la plantilla y tres versiones para tu negocio.
 - 📱 [Guía básica de formatos de Instagram](paginas/formatos-instagram.md) — reel, carrusel, foto, historia y destacadas: para qué sirve cada uno y cuál usar esta semana.
-- 🎨 **Plantillas de Canva** — 22 diseños listos. Abre la que quieras y usa "Usar plantilla" para tener tu propia copia. <!-- PENDIENTE: enlace para compartir la carpeta "Plantillas para alumnos" de Canva --> *Enlace en camino.*
+- 🎨 [Plantillas de Canva](https://www.canva.com/folder/FAHcDhfGjdk) — 22 diseños listos. Abre la que quieras y usa "Usar plantilla" (o "Archivo → Hacer una copia") para tener tu propia copia y editarla sin tocar la original.
 - 🧰 [⬇️ Descargar la Guía de herramientas (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-herramientas.pdf) — qué usar en cada paso, por nivel: básico (gratis, desde el celular), intermedio y experto.
 - 📝 [Notas del Día 2](paginas/notas-del-taller.md)
 
