@@ -47,7 +47,10 @@ Lo que queremos de verdad no es hacer contenido: es conseguir clientes de forma 
 
 Cómo decide Instagram a quién mostrarle lo que publicas, por qué conviene hablar siempre de lo mismo y de dónde sacar ideas sin quedarte en blanco. Armamos tu *swipe file* (tu colección de ideas que ya le funcionaron a otros) y escribes tus primeras publicaciones.
 
+- 📋 [Hacer mi copia del swipe file](https://docs.google.com/spreadsheets/d/1XwC51hVgfJdV_-IXoV_nZCFiwKzdvISCUEPhEi-IraA/copy) — la plantilla para guardar las publicaciones que te detienen. Te marca en verde las que le fueron al doble o más de lo normal de esa cuenta.
 - 🎣 [Los 101 ganchos](paginas/101-ganchos.md) — la primera línea decide si alguien se detiene. 101 plantillas con ejemplos de negocios pequeños.
+- 🤖 [El prompt para hacer crecer tus ganchos](paginas/prompt-ganchos.md) — le pegas a tu IA un gancho que viste y te devuelve la plantilla y tres versiones para tu negocio.
+- 📱 [Guía básica de formatos de Instagram](paginas/formatos-instagram.md) — reel, carrusel, foto, historia y destacadas: para qué sirve cada uno y cuál usar esta semana.
 - 🎨 **Plantillas de Canva** — 22 diseños listos. Abre la que quieras y usa "Usar plantilla" para tener tu propia copia. <!-- PENDIENTE: enlace para compartir la carpeta "Plantillas para alumnos" de Canva --> *Enlace en camino.*
 - 🧰 [⬇️ Descargar la Guía de herramientas (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-herramientas.pdf) — qué usar en cada paso, por nivel: básico (gratis, desde el celular), intermedio y experto.
 - 📝 [Notas del Día 2](paginas/notas-del-taller.md)
@@ -109,6 +112,7 @@ Taller de Estrategia de Contenido Basada en Datos · [marionomics.com](https://m
 - `paginas/` — las guías paso a paso y las notas de cada sesión.
 - `descargas/` — los archivos que te descargas desde esta página.
 - `img/` — las fotos de las guías.
+- `bonus-substack/` — los recursos de la serie del taller en [Marionomics](https://marionomics.substack.com).
 - `skill-contenido-con-datos/` — lo que va adentro del sistema de IA, por si te da curiosidad verlo. No necesitas abrirlo.
 
 </details>
