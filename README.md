@@ -2,7 +2,7 @@
 
 # Taller de Estrategia de Contenido Basada en Datos
 
-**27 de noviembre al 5 de diciembre** · viernes de 6 a 9 p. m. y sábados de 10 a 1.
+**27 de noviembre al 5 de diciembre** · viernes de 5 a 8 p. m. y sábados de 9 a 12.
 
 ¡Hola! Aquí vive todo lo del taller: las notas de cada sesión, las guías paso a paso y lo que te puedes descargar. Guarda esta página en tus favoritos, porque vamos a regresar a ella en cada sesión.
 
