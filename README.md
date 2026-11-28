@@ -6,6 +6,9 @@
 
 ¡Hola! Aquí vive todo lo del taller: las notas de cada sesión, las guías paso a paso y lo que te puedes descargar. Guarda esta página en tus favoritos, porque vamos a regresar a ella en cada sesión.
 
+> ## 🎁 [Todos los recursos del taller, en una sola página](paginas/recursos.md)
+> Los enlaces de todos los bonus, con qué es cada uno y para qué te sirve. Si solo vas a guardar un enlace, que sea ese.
+
 ---
 
 ## Si nunca habías usado GitHub, lee esto primero
@@ -51,8 +54,8 @@ Cómo decide Instagram a quién mostrarle lo que publicas, por qué conviene hab
 - 🎣 [Los 101 ganchos](paginas/101-ganchos.md) — la primera línea decide si alguien se detiene. 101 plantillas con ejemplos de negocios pequeños.
 - 🤖 [El prompt para hacer crecer tus ganchos](paginas/prompt-ganchos.md) — le pegas a tu IA un gancho que viste y te devuelve la plantilla y tres versiones para tu negocio.
 - 📱 [Guía básica de formatos de Instagram](paginas/formatos-instagram.md) — reel, carrusel, foto, historia y destacadas: para qué sirve cada uno y cuál usar esta semana.
-- 🎨 [Plantillas de Canva](https://www.canva.com/folder/FAHcDhfGjdk) — 22 diseños listos. Abre la que quieras y usa "Usar plantilla" (o "Archivo → Hacer una copia") para tener tu propia copia y editarla sin tocar la original.
-- 🧰 [⬇️ Descargar la Guía de herramientas (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-herramientas.pdf) — qué usar en cada paso, por nivel: básico (gratis, desde el celular), intermedio y experto.
+- 🎨 [Plantillas de Canva](https://www.canva.com/d/AzruGkvHXo3NY9Z) — 22 diseños listos. Abre la que quieras y usa "Usar plantilla" (o "Archivo → Hacer una copia") para tener tu propia copia y editarla sin tocar la original.
+- 🧰 [Guía de herramientas](paginas/guia-herramientas.md) — qué usar en cada paso, por nivel: básico (gratis, desde el celular), intermedio y experto.
 - 📝 [Notas del Día 2](paginas/notas-del-taller.md)
 
 ### Día 3 · Viernes 4 de diciembre — Tus estadísticas y tus publicaciones ganadoras
