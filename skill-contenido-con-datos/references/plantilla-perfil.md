@@ -32,6 +32,7 @@ Actualizado: AAAA-MM-DD
 - Lo que no hacemos / no vendemos:
 
 ## Cómo habla
+- Tipo de voz: principal ___ / de respaldo ___ (ver `tipos-de-voz.md`)
 - Trato: tú / usted
 - Emojis: cuáles sí, cuáles nunca
 - Expresiones propias (textuales):

@@ -40,6 +40,9 @@ ejemplo: "¿Me cuentas una vez concreta?" o "¿Cómo se ve eso en un día normal
 
 ## Bloque 4. Tu voz
 
+- ¿Hiciste el quiz de los 5 tipos de voz? ¿Qué te salió como voz principal y de
+  respaldo? (Si no lo hizo, explícale los 5 tipos de `tipos-de-voz.md` en una
+  línea cada uno y pregúntale con cuál se identifica; confírmalo con sus muestras.)
 - Pásame de 3 a 5 mensajes reales que le hayas mandado a clientes por WhatsApp,
   o captions viejos que te hayan gustado. (Si no tiene: "Cuéntame, como si
   estuvieras en el mostrador, cómo le explicarías tu producto estrella a alguien

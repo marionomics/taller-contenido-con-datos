@@ -70,7 +70,9 @@ Para este día ya llevas una semana publicando y ya hay números. Los bajamos a 
 
 Instalamos un sistema de IA que te entrevista para aprender cómo hablas, escribe las publicaciones de tu semana con tu voz y aprende de tu Registro qué te funciona. Sales con tu semana escrita y programada. Funciona con la cuenta gratis de Claude.
 
+- 🎯 [El quiz: ¿cuál de los 5 tipos de voz es la tuya?](https://claude.ai/artifact/CwytgSPMLbwdm47r8yVRwc) — 8 preguntas, 2 minutos. Llévate el resultado a la entrevista de voz.
 - 🤖 [⬇️ Descargar el sistema de IA (ZIP)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/contenido-con-datos.zip) — súbelo tal cual a Claude, sin abrirlo ni descomprimirlo.
+- 🧩 [Cómo instalar una skill en Claude](paginas/instalar-skill.md) — 7 pasos con imágenes, para quien nunca ha instalado una.
 - 📄 [⬇️ Descargar la guía de instalación (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-instalacion.pdf) — de cero a tu primera tanda en 25 minutos.
 
 ---

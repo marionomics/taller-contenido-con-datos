@@ -21,7 +21,7 @@ Todo funciona con planes gratis. No necesitas cuenta de GitHub ni instalar nada 
 | [Guía de formatos de Instagram](formatos-instagram.md) | Para qué sirve cada formato: reel, carrusel, foto, historia | Día 2 |
 | [Guía de herramientas](guia-herramientas.md) | Qué app usar en cada paso, por nivel | Todo el taller |
 | [Registro de campañas (Google Sheets)](https://docs.google.com/spreadsheets/d/1TWUgTiTfYqtHqzzHHxjtPCQacDAhNwETWPGReMGbhL8/copy) | Tu tablero para encontrar tus mejores publicaciones y medir tu retorno | Día 3 |
-| [Sistema de IA (ZIP)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/contenido-con-datos.zip) + [guía de instalación (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-instalacion.pdf) | Escribe tus publicaciones con tu voz | Día 4 |
+| [Sistema de IA (ZIP)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/contenido-con-datos.zip) + [cómo instalar una skill](instalar-skill.md) + [guía de instalación (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-instalacion.pdf) + [quiz de tipos de voz](https://claude.ai/artifact/CwytgSPMLbwdm47r8yVRwc) | Escribe tus publicaciones con tu voz | Día 4 |
 | Grupo de WhatsApp | Los demás negocios del taller | Siempre |
 | Clases en línea de marionomics.com | Para seguir aprendiendo a tu ritmo | Después del taller |
 
@@ -89,7 +89,7 @@ Guías para llenarlo:
 
 ## 🤖 El sistema de IA que escribe con tu voz
 
-**[⬇️ Descargar el sistema de IA (ZIP)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/contenido-con-datos.zip)** · **[⬇️ Descargar la guía de instalación (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-instalacion.pdf)**
+**[⬇️ Descargar el sistema de IA (ZIP)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/contenido-con-datos.zip)** · **[⬇️ Descargar la guía de instalación (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-instalacion.pdf)** · **[🧩 Cómo instalar una skill (con imágenes)](instalar-skill.md)** · **[🎯 Quiz: ¿cuál es tu voz?](https://claude.ai/artifact/CwytgSPMLbwdm47r8yVRwc)**
 
 **Qué es:** un sistema que se instala en Claude (funciona con la cuenta gratis). Primero te entrevista para aprender cómo hablas y a quién le vendes. Después escribe tandas de publicaciones con tu voz y aprende de tu Registro de campañas qué te funciona.
 

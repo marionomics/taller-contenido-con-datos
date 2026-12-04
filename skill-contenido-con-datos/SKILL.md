@@ -28,6 +28,9 @@ que la voz va a mejorar mucho con el perfil.
 
 Antes de escribir cualquier publicación lee `references/reglas-de-voz.md`. Es la
 parte que separa una publicación que suena a persona de una que suena a IA.
+Si el perfil trae un tipo de voz (o la persona te lo dice, por ejemplo al pegar
+el resultado del quiz), lee también `references/tipos-de-voz.md` y escribe con
+esa estructura.
 
 ---
 
@@ -228,6 +231,8 @@ voz que vas a tener.
 
 - `references/reglas-de-voz.md` — lo que hace sonar a IA y está prohibido; las
   reglas que separan una buena publicación de una mala. Léelo siempre.
+- `references/tipos-de-voz.md` — los 5 tipos de voz (Storyteller, Opinador,
+  Presentador de datos, Frameworks, Mienta-madres) y cómo usarlos.
 - `references/entrevista.md` — preguntas de la entrevista de voz, por bloques.
 - `references/plantilla-perfil.md` — estructura del `perfil-de-voz.md`.
 - `references/ganchos.md` — 101 ganchos en 11 tipos, con plantilla y ejemplo.

@@ -8,6 +8,35 @@ No necesitas cuenta de GitHub ni instalar nada. Cada enlace abre la guía o la p
 
 ---
 
+## Día 4 · Los 5 tipos de voz y el sistema de IA que escribe tu semana
+
+**🎯 [El quiz: ¿cuál es tu voz?](https://claude.ai/artifact/CwytgSPMLbwdm47r8yVRwc)**
+Ocho preguntas, dos minutos. Te dice tu voz principal y la de respaldo (Storyteller, Opinador, Presentador de datos, Frameworks o Mienta-madres), un gancho de ejemplo y un texto para pegárselo a la IA.
+
+**🤖 [Descargar el sistema de IA (ZIP)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/contenido-con-datos.zip)**
+La skill de Claude que te entrevista, escribe tu tanda de 7 publicaciones con tu voz y aprende de tu Registro. Súbela tal cual a Claude, sin descomprimirla. Funciona con la cuenta gratis.
+
+**🧩 [Cómo instalar una skill en Claude](../paginas/instalar-skill.md)**
+Siete pasos con imágenes: dónde encender los archivos, dónde se sube la skill y cómo comprobar que quedó encendida.
+
+**📄 [Descargar la guía de instalación (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-instalacion.pdf)**
+De cero a tu primera tanda en 25 minutos.
+
+---
+
+## Día 3 · Cómo encontrar tus publicaciones ganadoras con tus datos
+
+**📥 [Cómo descargar tus datos de Meta Business Suite](../paginas/descargar-datos-meta.md)**
+Cinco pasos con capturas para bajar tus publicaciones de los últimos 90 días a un archivo.
+
+**📊 [Hacer mi copia del Registro de campañas (Google Sheets)](https://docs.google.com/spreadsheets/d/1TWUgTiTfYqtHqzzHHxjtPCQacDAhNwETWPGReMGbhL8/copy)**
+Pegas tus datos y la hoja calcula tu mediana y marca como outlier cada publicación que va al doble o más. Trae el ejemplo de una panadería.
+
+**🧮 [Cómo llenar tu Registro y bajarlo para la IA](../paginas/llenar-registro.md)**
+Cuatro pasos con capturas: copiar, pegar, etiquetar y descargar en CSV.
+
+---
+
 ## Día 2 · El algoritmo, el swipe file y las estructuras para publicar
 
 **📋 [Hacer mi copia del swipe file (Google Sheets)](https://docs.google.com/spreadsheets/d/1XwC51hVgfJdV_-IXoV_nZCFiwKzdvISCUEPhEi-IraA/copy)**
@@ -28,15 +57,6 @@ Reel, carrusel, foto, historia y destacadas: qué es cada uno y qué trabajo hac
 
 **📝 [Las notas completas del Día 1](../paginas/dia-1.md)**
 La versión del taller, con los cinco ejercicios de clase y un ejemplo resuelto de principio a fin.
-
----
-
-## Lo que viene
-
-- **Día 3 · viernes 4 de diciembre:** cómo usar tus estadísticas para encontrar tus publicaciones ganadoras.
-- **Día 4 · sábado 5 de diciembre:** cómo producir en lote y calendarizar publicaciones con tu voz, con ayuda de la IA.
-
-Los recursos de cada día se agregan aquí el mismo día que sale la nota.
 
 ---
 
