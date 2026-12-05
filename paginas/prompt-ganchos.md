@@ -33,7 +33,7 @@ Mi negocio: [qué vendes y dónde. Ej.: panadería de barrio en Durango]
 Mi cliente: [a quién le vendes y qué problema le resuelves. Ej.: familias que compran pan diario y quieren que les dure fresco]
 
 Ganchos que encontré:
-[pega aquí el gancho, o varios, uno por renglón]
+https://github.com/marionomics/taller-contenido-con-datos/blob/main/paginas/101-ganchos.md
 
 Para cada gancho, dame:
 
