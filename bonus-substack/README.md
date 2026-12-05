@@ -19,6 +19,9 @@ La skill de Claude que te entrevista, escribe tu tanda de 7 publicaciones con tu
 **🧩 [Cómo instalar una skill en Claude](../paginas/instalar-skill.md)**
 Siete pasos con imágenes: dónde encender los archivos, dónde se sube la skill y cómo comprobar que quedó encendida.
 
+**🗓️ [Cómo programar tus publicaciones en Meta Business Suite](../paginas/programar-publicaciones.md)**
+Seis pasos con fotos para dejar tu semana programada en el Planificador.
+
 **📄 [Descargar la guía de instalación (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-instalacion.pdf)**
 De cero a tu primera tanda en 25 minutos.
 

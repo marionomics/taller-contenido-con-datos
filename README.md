@@ -73,6 +73,7 @@ Instalamos un sistema de IA que te entrevista para aprender cómo hablas, escrib
 - 🎯 [El quiz: ¿cuál de los 5 tipos de voz es la tuya?](https://claude.ai/artifact/CwytgSPMLbwdm47r8yVRwc) — 8 preguntas, 2 minutos. Llévate el resultado a la entrevista de voz.
 - 🤖 [⬇️ Descargar el sistema de IA (ZIP)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/contenido-con-datos.zip) — súbelo tal cual a Claude, sin abrirlo ni descomprimirlo.
 - 🧩 [Cómo instalar una skill en Claude](paginas/instalar-skill.md) — 7 pasos con imágenes, para quien nunca ha instalado una.
+- 🗓️ [Cómo programar tus publicaciones en Meta Business Suite](paginas/programar-publicaciones.md) — 6 pasos con fotos para dejar tu semana programada de una sentada.
 - 📄 [⬇️ Descargar la guía de instalación (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-instalacion.pdf) — de cero a tu primera tanda en 25 minutos.
 
 ---

@@ -23,6 +23,7 @@ Todo funciona con planes gratis. No necesitas cuenta de GitHub ni instalar nada 
 | [Registro de campañas (Google Sheets)](https://docs.google.com/spreadsheets/d/1TWUgTiTfYqtHqzzHHxjtPCQacDAhNwETWPGReMGbhL8/copy) | Tu tablero para encontrar tus mejores publicaciones y medir tu retorno | Día 3 |
 | [Sistema de IA (ZIP)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/contenido-con-datos.zip) + [cómo instalar una skill](instalar-skill.md) + [guía de instalación (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-instalacion.pdf) + [quiz de tipos de voz](https://claude.ai/artifact/CwytgSPMLbwdm47r8yVRwc) | Escribe tus publicaciones con tu voz | Día 4 |
 | [Calendario: 20 días de contenido](https://claude.ai/artifact/CuuqcDeKFg9SDXpTJZDqrp) ([en una página](calendario-navidad.md)) | Una idea por día con su titular, del 5 al 24 de diciembre | Después del taller |
+| [Cómo programar tus publicaciones](programar-publicaciones.md) | Meta Business Suite paso a paso, con fotos | Día 4 |
 | Grupo de WhatsApp | Los demás negocios del taller | Siempre |
 | Clases en línea de marionomics.com | Para seguir aprendiendo a tu ritmo | Después del taller |
 
@@ -100,6 +101,14 @@ Guías para llenarlo:
 
 - [Cómo crear tu Instagram y pasarlo a cuenta profesional](cuenta-profesional-instagram.md): sin esto, Instagram no guarda tus números.
 - [Notas del Día 1](dia-1.md) y [notas del Día 2](notas-del-taller.md): lo que vimos en clase, para repasar en casa.
+
+## 🗓️ Cómo programar tus publicaciones
+
+**[Abrir la guía](programar-publicaciones.md)**
+
+**Qué es:** seis pasos con fotos para programar publicaciones y reels de Instagram (y Facebook) desde el Planificador de Meta Business Suite, gratis.
+
+**Para qué te sirve:** escribes tu semana en una sentada, la programas en otra y ya no tienes que acordarte de publicar todos los días.
 
 ## 🎄 Calendario: 20 días de contenido de aquí a Navidad
 
