@@ -83,8 +83,7 @@ Instalamos un sistema de IA que te entrevista para aprender cómo hablas, escrib
 ### 🎄 20 días de contenido de aquí a Navidad
 Una idea por día, del 5 al 24 de diciembre: la pregunta que contestas para tu negocio, un ejemplo de otro giro y el titular armado con la fórmula. Tú solo sigues los pasos y publicas.
 
-- [Abrir el calendario interactivo](https://claude.ai/artifact/CuuqcDeKFg9SDXpTJZDqrp) — marcas los días que ya publicaste y copias el prompt del día para tu sistema de IA.
-- [Ver los 20 días en una sola página](paginas/calendario-navidad.md)
+- **[Abrir el calendario](paginas/calendario-navidad.md)** — cada día trae su prompt listo para copiar y pegar en tu sistema de IA.
 
 ### 💬 Grupo de WhatsApp
 Comparte tus publicaciones y tus números con los demás del taller y recibe ideas antes de publicar.

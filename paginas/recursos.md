@@ -22,7 +22,7 @@ Todo funciona con planes gratis. No necesitas cuenta de GitHub ni instalar nada 
 | [Guía de herramientas](guia-herramientas.md) | Qué app usar en cada paso, por nivel | Todo el taller |
 | [Registro de campañas (Google Sheets)](https://docs.google.com/spreadsheets/d/1TWUgTiTfYqtHqzzHHxjtPCQacDAhNwETWPGReMGbhL8/copy) | Tu tablero para encontrar tus mejores publicaciones y medir tu retorno | Día 3 |
 | [Sistema de IA (ZIP)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/contenido-con-datos.zip) + [cómo instalar una skill](instalar-skill.md) + [guía de instalación (PDF)](https://github.com/marionomics/taller-contenido-con-datos/raw/main/descargas/guia-instalacion.pdf) + [quiz de tipos de voz](https://claude.ai/artifact/CwytgSPMLbwdm47r8yVRwc) | Escribe tus publicaciones con tu voz | Día 4 |
-| [Calendario: 20 días de contenido](https://claude.ai/artifact/CuuqcDeKFg9SDXpTJZDqrp) ([en una página](calendario-navidad.md)) | Una idea por día con su titular, del 5 al 24 de diciembre | Después del taller |
+| [Calendario: 20 días de contenido](calendario-navidad.md) | Una idea por día con su titular, del 5 al 24 de diciembre | Después del taller |
 | [Cómo programar tus publicaciones](programar-publicaciones.md) | Meta Business Suite paso a paso, con fotos | Día 4 |
 | Grupo de WhatsApp | Los demás negocios del taller | Siempre |
 | Clases en línea de marionomics.com | Para seguir aprendiendo a tu ritmo | Después del taller |
@@ -112,11 +112,11 @@ Guías para llenarlo:
 
 ## 🎄 Calendario: 20 días de contenido de aquí a Navidad
 
-**[Abrir el calendario](https://claude.ai/artifact/CuuqcDeKFg9SDXpTJZDqrp)** · [Ver los 20 días en una sola página](calendario-navidad.md)
+**[Abrir el calendario](calendario-navidad.md)**
 
 **Qué es:** una idea por día, del 5 al 24 de diciembre. Cada día trae la pregunta que contestas para tu negocio, un ejemplo de otro giro y el titular armado con la fórmula {número} + {para quién} + {para que} + (aunque…).
 
-**Para qué te sirve:** para no quedarte en blanco mientras haces el hábito de publicar diario. En el calendario marcas lo que ya publicaste y copias el prompt del día para tu sistema de IA.
+**Para qué te sirve:** para no quedarte en blanco mientras haces el hábito de publicar diario. Cada día trae su prompt listo para copiar en tu sistema de IA, y lo que publiques lo anotas en tu Registro.
 
 ## 💬 El grupo de WhatsApp
 
