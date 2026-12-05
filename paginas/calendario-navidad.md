@@ -4,7 +4,7 @@
 
 Una idea por día, del sábado 5 al jueves 24 de diciembre. Cada día trae la pregunta que tienes que contestar para tu negocio, un ejemplo de otro giro y el titular armado con la fórmula.
 
-**Cómo usar esta página:** busca el día de hoy en la lista de abajo. Cada día termina con un prompt listo: lo copias con el botón del recuadro gris y lo pegas en una conversación dentro de tu proyecto "Mi contenido" en Claude. Cuando publiques, anótalo en tu [Registro de campañas](https://docs.google.com/spreadsheets/d/1TWUgTiTfYqtHqzzHHxjtPCQacDAhNwETWPGReMGbhL8/copy): así llevas la cuenta de los días que ya hiciste.
+**Cómo usar esta página:** busca el día de hoy en la lista de abajo. Cada día termina con un prompt listo: lo copias con el botón del recuadro gris y lo pegas en una conversación nueva dentro de tu proyecto "Mi contenido" en Claude, donde está tu perfil de voz. La IA contesta la pregunta del día con lo que le contaste en la entrevista, así que no empiezas de cero. Si todavía no haces la entrevista, [hazla primero](instalar-skill.md). Cuando publiques, anótalo en tu [Registro de campañas](https://docs.google.com/spreadsheets/d/1TWUgTiTfYqtHqzzHHxjtPCQacDAhNwETWPGReMGbhL8/copy): así llevas la cuenta de los días que ya hiciste.
 
 ---
 
@@ -48,22 +48,27 @@ Los ejemplos son de otros giros a propósito: tu trabajo es contestar la misma p
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "¿Qué error comete tu cliente cada diciembre (con las
-prisas, las fiestas o el aguinaldo) que le sale caro en
-enero?"
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "¿Qué error comete tu cliente cada
+diciembre (con las prisas, las fiestas o el aguinaldo) que le
+sale caro en enero?"
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "5
-cosas que revisar en tu coche, para familias que salen a
-carretera en diciembre, para que el viaje no termine en grúa
-(aunque tu coche sea nuevo)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "5 cosas que revisar en
+tu coche, para familias que salen a carretera en diciembre,
+para que el viaje no termine en grúa (aunque tu coche sea
+nuevo)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -83,22 +88,27 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "Escoge una de las 10 preguntas que más te hacen tus
-clientes (la tarea del Día 1) y contéstala completa, como si
-el cliente estuviera frente a ti."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "Escoge una de las 10 preguntas que
+más te hacen tus clientes (la tarea del Día 1) y contéstala
+completa, como si el cliente estuviera frente a ti."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "3
-días de anticipación, para quienes organizan la posada de la
-oficina, para que no te quedes sin pastel (aunque lo quieras
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "3 días de
+anticipación, para quienes organizan la posada de la oficina,
+para que no te quedes sin pastel (aunque lo quieras
 personalizado)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -118,21 +128,26 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "¿Qué parte de tu trabajo nadie ve y explica por qué
-cobras lo que cobras?"
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "¿Qué parte de tu trabajo nadie ve y
+explica por qué cobras lo que cobras?"
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "4
-horas antes de abrir, para quienes creen que un arreglo "solo
-son flores", para que sepas qué estás pagando (aunque lo
-compres en el último minuto)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "4 horas antes de
+abrir, para quienes creen que un arreglo "solo son flores",
+para que sepas qué estás pagando (aunque lo compres en el
+último minuto)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -152,21 +167,26 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "¿Qué cosa que "todo el mundo sabe" en tu giro es falsa?
-Explica por qué y qué hacer en su lugar."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "¿Qué cosa que "todo el mundo sabe"
+en tu giro es falsa? Explica por qué y qué hacer en su lugar."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "2
-minutos y sin apretar, para quienes creen que cepillar fuerte
-limpia mejor, para que no te sangren las encías (aunque uses
-el mejor cepillo)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "2 minutos y sin
+apretar, para quienes creen que cepillar fuerte limpia mejor,
+para que no te sangren las encías (aunque uses el mejor
+cepillo)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -186,21 +206,26 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "Muestra un antes y después real de tu trabajo y explica
-en 3 pasos qué hiciste."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "Muestra un antes y después real de
+tu trabajo y explica en 3 pasos qué hiciste."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "3
-pasos de un tratamiento, para quienes se van a pintar el pelo
-para las fiestas, para que el color dure hasta Reyes (aunque
-te laves el pelo diario)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "3 pasos de un
+tratamiento, para quienes se van a pintar el pelo para las
+fiestas, para que el color dure hasta Reyes (aunque te laves
+el pelo diario)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -220,21 +245,25 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "¿Qué tiene que revisar tu cliente antes de comprarle a
-cualquiera (tú incluido)?"
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "¿Qué tiene que revisar tu cliente
+antes de comprarle a cualquiera (tú incluido)?"
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "5
-cosas que revisar en un juguete, para papás que compran
-regalos de Navidad, para que no se rompa el 26 (aunque esté en
-oferta)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "5 cosas que revisar en
+un juguete, para papás que compran regalos de Navidad, para
+que no se rompa el 26 (aunque esté en oferta)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -254,13 +283,18 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. Hoy es día de datos del calendario de 20
-días. Te subo mi Registro de campañas en CSV: analízalo y dime
-cuál fue mi publicación ganadora y qué tiene en común con las
-demás que funcionaron. Luego escríbeme una variación con otro
-gancho y otro ángulo, con un titular que siga la fórmula:
-número + para quién + para que + (aunque…). Si te falta un
-dato, pregúntamelo; no inventes.
+Lee mi perfil-de-voz.md de este proyecto. Hoy es día de datos
+del calendario de 20 días. Te subo mi Registro de campañas en
+CSV: dime cuál fue mi publicación ganadora y qué tiene en
+común con las demás que funcionaron.
+
+Luego escríbeme una variación con otro gancho y otro ángulo,
+usando lo que ya te conté en la entrevista (mis clientes, mis
+historias, mis palabras), con un titular que siga la fórmula:
+número + para quién + para que + (aunque…).
+
+Agrega a la sección "Lo que funciona" de mi perfil lo que
+aprendiste hoy.
 ```
 
 [↑ Volver a los días](#dias)
@@ -280,21 +314,25 @@ dato, pregúntamelo; no inventes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "Cuenta el caso de un cliente: cómo llegó contigo, qué
-había intentado antes y qué cambió."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "Cuenta el caso de un cliente: cómo
+llegó contigo, qué había intentado antes y qué cambió."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "1
-carta del SAT y 3 meses atrasados, para dueños que dejan la
-contabilidad para después, para que no te pase en abril
-(aunque factures poco)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "1 carta del SAT y 3
+meses atrasados, para dueños que dejan la contabilidad para
+después, para que no te pase en abril (aunque factures poco)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -314,21 +352,25 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "¿Qué consejo popular de tu giro no recomendarías nunca?
-Di por qué, con convicción."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "¿Qué consejo popular de tu giro no
+recomendarías nunca? Di por qué, con convicción."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "2
-semanas de ventaja, para quienes van a empezar el gym en
-enero, para que no lo dejes en febrero (aunque solo puedas ir
-2 días)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "2 semanas de ventaja,
+para quienes van a empezar el gym en enero, para que no lo
+dejes en febrero (aunque solo puedas ir 2 días)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -348,21 +390,27 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "¿Cuánto le cuesta a tu cliente NO resolver su problema?
-Haz la cuenta con números reales de tu negocio."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "¿Cuánto le cuesta a tu cliente NO
+resolver su problema? Haz la cuenta con números reales de tu
+negocio."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "1
-esquema de vacunas contra 1 hospitalización, para quienes van
-a regalar un cachorro en Navidad, para que el regalo no
-termine en urgencias (aunque se vea sanito)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "1 esquema de vacunas
+contra 1 hospitalización, para quienes van a regalar un
+cachorro en Navidad, para que el regalo no termine en
+urgencias (aunque se vea sanito)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -382,21 +430,27 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "Enseña a hacer algo útil relacionado con tu negocio en 3
-pasos, aunque eso signifique que no te contraten para eso."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "Enseña a hacer algo útil
+relacionado con tu negocio en 3 pasos, aunque eso signifique
+que no te contraten para eso."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "3
-pasos para destapar la tarja, para quienes van a cocinar la
-cena del 24, para que no tengas que llamar a nadie en
-Nochebuena (aunque no tengas herramienta)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "3 pasos para destapar
+la tarja, para quienes van a cocinar la cena del 24, para que
+no tengas que llamar a nadie en Nochebuena (aunque no tengas
+herramienta)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -416,21 +470,26 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "¿Qué pregunta te da pena contestar en público (precio,
-tiempos, garantías)? Contéstala hoy."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "¿Qué pregunta te da pena contestar
+en público (precio, tiempos, garantías)? Contéstala hoy."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "12
-horas de trabajo detrás de 1 hora de sesión, para quienes
-quieren su foto familiar navideña, para que sepas qué incluye
-el precio (aunque tengas buen celular)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "12 horas de trabajo
+detrás de 1 hora de sesión, para quienes quieren su foto
+familiar navideña, para que sepas qué incluye el precio
+(aunque tengas buen celular)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -450,21 +509,27 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "¿Qué está pasando ahora en tu ciudad o en tu giro que
-afecte a tu cliente? Explícalo en sencillo."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "¿Qué está pasando ahora en tu
+ciudad o en tu giro que afecte a tu cliente? Explícalo en
+sencillo."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "15
-días de salario antes del 20 de diciembre, para empleados que
-no saben cuánto les toca de aguinaldo, para que revises que te
-paguen completo (aunque lleves menos de un año)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "15 días de salario
+antes del 20 de diciembre, para empleados que no saben cuánto
+les toca de aguinaldo, para que revises que te paguen completo
+(aunque lleves menos de un año)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -484,13 +549,18 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. Hoy es día de datos del calendario de 20
-días. Te subo mi Registro de campañas en CSV: analízalo y dime
-cuál fue mi publicación ganadora y qué tiene en común con las
-demás que funcionaron. Luego escríbeme una variación con otro
-gancho y otro ángulo, con un titular que siga la fórmula:
-número + para quién + para que + (aunque…). Si te falta un
-dato, pregúntamelo; no inventes.
+Lee mi perfil-de-voz.md de este proyecto. Hoy es día de datos
+del calendario de 20 días. Te subo mi Registro de campañas en
+CSV: dime cuál fue mi publicación ganadora y qué tiene en
+común con las demás que funcionaron.
+
+Luego escríbeme una variación con otro gancho y otro ángulo,
+usando lo que ya te conté en la entrevista (mis clientes, mis
+historias, mis palabras), con un titular que siga la fórmula:
+número + para quién + para que + (aunque…).
+
+Agrega a la sección "Lo que funciona" de mi perfil lo que
+aprendiste hoy.
 ```
 
 [↑ Volver a los días](#dias)
@@ -510,22 +580,27 @@ dato, pregúntamelo; no inventes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "Haz una historia con encuesta o caja de preguntas sobre
-el problema que resuelves. Lo que te contesten es tu contenido
-de la próxima semana."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "Haz una historia con encuesta o
+caja de preguntas sobre el problema que resuelves. Lo que te
+contesten es tu contenido de la próxima semana."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "3
-frases para tu viaje, para quienes van a viajar en vacaciones
-y les da pena hablar, para que pidas lo que quieres (aunque tu
-inglés sea básico)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "3 frases para tu
+viaje, para quienes van a viajar en vacaciones y les da pena
+hablar, para que pidas lo que quieres (aunque tu inglés sea
+básico)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -545,21 +620,25 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "¿Qué te niegas a hacer o a vender, y por qué? Eso dice
-más de ti que tus promociones."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "¿Qué te niegas a hacer o a vender,
+y por qué? Eso dice más de ti que tus promociones."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "20
-minutos por jarra, para quienes toman café antes del trabajo,
-para que siempre sepa a recién hecho (aunque llegues en la
-hora pico)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "20 minutos por jarra,
+para quienes toman café antes del trabajo, para que siempre
+sepa a recién hecho (aunque llegues en la hora pico)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -579,21 +658,27 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "Haz una guía rápida para que tu cliente regale lo que
-vendes (o algo relacionado) sin equivocarse."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "Haz una guía rápida para que tu
+cliente regale lo que vendes (o algo relacionado) sin
+equivocarse."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "5
-regalos de menos de $300, para quienes tienen intercambio y no
-conocen a su amigo secreto, para que quedes bien (aunque lo
-compres el mismo día)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "5 regalos de menos de
+$300, para quienes tienen intercambio y no conocen a su amigo
+secreto, para que quedes bien (aunque lo compres el mismo
+día)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -613,21 +698,25 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "¿Por qué empezaste tu negocio? Cuéntalo en tres momentos:
-antes, el día que decidiste y hoy."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "¿Por qué empezaste tu negocio?
+Cuéntalo en tres momentos: antes, el día que decidiste y hoy."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "1
-horno prestado y 3 años, para quienes compran en negocios
-locales, para que sepas a quién le compras (aunque sea tu
-primera vez)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "1 horno prestado y 3
+años, para quienes compran en negocios locales, para que sepas
+a quién le compras (aunque sea tu primera vez)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -647,21 +736,25 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "¿Qué le puedes resolver a tu cliente a última hora? Dile
-exactamente cómo y hasta cuándo."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "¿Qué le puedes resolver a tu
+cliente a última hora? Dile exactamente cómo y hasta cuándo."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro: "4
-peinados de 20 minutos, para quienes no alcanzaron cita para
-Nochebuena, para que llegues lista a la cena (aunque tengas el
-pelo corto)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "4 peinados de 20
+minutos, para quienes no alcanzaron cita para Nochebuena, para
+que llegues lista a la cena (aunque tengas el pelo corto)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
@@ -681,21 +774,25 @@ caption y llamado a la acción.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Usa mi perfil de voz. La idea de hoy del calendario de 20 días
-es: "Agradece con números: a cuántos clientes atendiste, qué
-aprendiste y qué cambia en 2027."
+Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+calendario de 20 días es: "Agradece con números: a cuántos
+clientes atendiste, qué aprendiste y qué cambia en 2027."
 
-1) Hazme las preguntas que necesites para contestarla con algo
-real de mi negocio. No inventes historias, precios ni
-clientes.
-2) Con mis respuestas, dame 3 titulares con la fórmula: número
-+ para quién + para que + (aunque…). Ejemplo de otro giro:
-"312 clientes en 2026, para quienes nos compraron este año,
-para que sepas qué viene en 2027 (aunque sea tu primera vez
-aquí)".
+1) Contéstala tú con lo que ya te conté en la entrevista: mis
+clientes, sus preguntas, mis historias, lo que me hace
+distinto y mis palabras. Dime de qué parte del perfil sacaste
+la respuesta.
+2) Dame 3 titulares con la fórmula: número + para quién + para
+que + (aunque…). Ejemplo de otro giro: "312 clientes en 2026,
+para quienes nos compraron este año, para que sepas qué viene
+en 2027 (aunque sea tu primera vez aquí)".
 3) Para el titular que yo elija, escribe la publicación
-completa en el formato más rápido que yo pueda hacer hoy, con
-caption y llamado a la acción.
+completa en un formato que mi perfil diga que sí puedo hacer,
+con caption y llamado a la acción.
+
+Si el perfil no trae algo que necesitas (un número, un caso
+real), pregúntame solo eso. No inventes historias, precios ni
+clientes.
 ```
 
 [↑ Volver a los días](#dias)
