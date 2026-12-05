@@ -70,4 +70,6 @@ ejemplo: "¿Me cuentas una vez concreta?" o "¿Cómo se ve eso en un día normal
 ## Al terminar
 
 Arma el perfil con `plantilla-perfil.md`, muéstraselo y pregúntale: "¿Qué no te
-suena a ti?". Corrige y entrégalo.
+suena a ti?". Corrige y entrégalo como archivo. Termina **siempre** con el
+mensaje del paso 6 del Modo 1 en `SKILL.md` (descargar el perfil y subirlo a los
+archivos del proyecto "Mi contenido"): sin ese paso, la entrevista se pierde.

@@ -4,7 +4,7 @@
 
 Una idea por día, del sábado 5 al jueves 24 de diciembre. Cada día trae la pregunta que tienes que contestar para tu negocio, un ejemplo de otro giro y el titular armado con la fórmula.
 
-**Cómo usar esta página:** busca el día de hoy en la lista de abajo. Cada día termina con un prompt listo: lo copias con el botón del recuadro gris y lo pegas en una conversación nueva dentro de tu proyecto "Mi contenido" en Claude, donde está tu perfil de voz. La IA contesta la pregunta del día con lo que le contaste en la entrevista, así que no empiezas de cero. Si todavía no haces la entrevista, [hazla primero](instalar-skill.md). Cuando publiques, anótalo en tu [Registro de campañas](https://docs.google.com/spreadsheets/d/1TWUgTiTfYqtHqzzHHxjtPCQacDAhNwETWPGReMGbhL8/copy): así llevas la cuenta de los días que ya hiciste.
+**Cómo usar esta página:** busca el día de hoy en la lista de abajo. Cada día termina con un prompt listo: lo copias con el botón del recuadro gris y lo pegas en una conversación nueva dentro de tu proyecto "Mi contenido" en Claude, donde está tu perfil de voz. La IA contesta la pregunta del día con lo que le contaste en la entrevista, así que no empiezas de cero. Si todavía no haces la entrevista o no subiste tu perfil al proyecto, [revisa los pasos 7 y 8](instalar-skill.md#7-pruébala-dentro-de-tu-proyecto). Cuando publiques, anótalo en tu [Registro de campañas](https://docs.google.com/spreadsheets/d/1TWUgTiTfYqtHqzzHHxjtPCQacDAhNwETWPGReMGbhL8/copy): así llevas la cuenta de los días que ya hiciste.
 
 ---
 
@@ -48,7 +48,8 @@ Los ejemplos son de otros giros a propósito: tu trabajo es contestar la misma p
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "¿Qué error comete tu cliente cada
 diciembre (con las prisas, las fiestas o el aguinaldo) que le
 sale caro en enero?"
@@ -88,7 +89,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "Escoge una de las 10 preguntas que
 más te hacen tus clientes (la tarea del Día 1) y contéstala
 completa, como si el cliente estuviera frente a ti."
@@ -128,7 +130,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "¿Qué parte de tu trabajo nadie ve y
 explica por qué cobras lo que cobras?"
 
@@ -167,7 +170,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "¿Qué cosa que "todo el mundo sabe"
 en tu giro es falsa? Explica por qué y qué hacer en su lugar."
 
@@ -206,7 +210,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "Muestra un antes y después real de
 tu trabajo y explica en 3 pasos qué hiciste."
 
@@ -245,7 +250,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "¿Qué tiene que revisar tu cliente
 antes de comprarle a cualquiera (tú incluido)?"
 
@@ -283,7 +289,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. Hoy es día de datos
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). Hoy es día de datos
 del calendario de 20 días. Te subo mi Registro de campañas en
 CSV: dime cuál fue mi publicación ganadora y qué tiene en
 común con las demás que funcionaron.
@@ -293,8 +300,9 @@ usando lo que ya te conté en la entrevista (mis clientes, mis
 historias, mis palabras), con un titular que siga la fórmula:
 número + para quién + para que + (aunque…).
 
-Agrega a la sección "Lo que funciona" de mi perfil lo que
-aprendiste hoy.
+Al final, dame mi perfil completo con lo que aprendiste hoy en
+la sección "Lo que funciona", para reemplazarlo en el
+proyecto.
 ```
 
 [↑ Volver a los días](#dias)
@@ -314,7 +322,8 @@ aprendiste hoy.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "Cuenta el caso de un cliente: cómo
 llegó contigo, qué había intentado antes y qué cambió."
 
@@ -352,7 +361,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "¿Qué consejo popular de tu giro no
 recomendarías nunca? Di por qué, con convicción."
 
@@ -390,7 +400,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "¿Cuánto le cuesta a tu cliente NO
 resolver su problema? Haz la cuenta con números reales de tu
 negocio."
@@ -430,7 +441,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "Enseña a hacer algo útil
 relacionado con tu negocio en 3 pasos, aunque eso signifique
 que no te contraten para eso."
@@ -470,7 +482,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "¿Qué pregunta te da pena contestar
 en público (precio, tiempos, garantías)? Contéstala hoy."
 
@@ -509,7 +522,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "¿Qué está pasando ahora en tu
 ciudad o en tu giro que afecte a tu cliente? Explícalo en
 sencillo."
@@ -549,7 +563,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. Hoy es día de datos
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). Hoy es día de datos
 del calendario de 20 días. Te subo mi Registro de campañas en
 CSV: dime cuál fue mi publicación ganadora y qué tiene en
 común con las demás que funcionaron.
@@ -559,8 +574,9 @@ usando lo que ya te conté en la entrevista (mis clientes, mis
 historias, mis palabras), con un titular que siga la fórmula:
 número + para quién + para que + (aunque…).
 
-Agrega a la sección "Lo que funciona" de mi perfil lo que
-aprendiste hoy.
+Al final, dame mi perfil completo con lo que aprendiste hoy en
+la sección "Lo que funciona", para reemplazarlo en el
+proyecto.
 ```
 
 [↑ Volver a los días](#dias)
@@ -580,7 +596,8 @@ aprendiste hoy.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "Haz una historia con encuesta o
 caja de preguntas sobre el problema que resuelves. Lo que te
 contesten es tu contenido de la próxima semana."
@@ -620,7 +637,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "¿Qué te niegas a hacer o a vender,
 y por qué? Eso dice más de ti que tus promociones."
 
@@ -658,7 +676,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "Haz una guía rápida para que tu
 cliente regale lo que vendes (o algo relacionado) sin
 equivocarse."
@@ -698,7 +717,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "¿Por qué empezaste tu negocio?
 Cuéntalo en tres momentos: antes, el día que decidiste y hoy."
 
@@ -736,7 +756,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "¿Qué le puedes resolver a tu
 cliente a última hora? Dile exactamente cómo y hasta cuándo."
 
@@ -774,7 +795,8 @@ clientes.
 **📋 Prompt para tu sistema de IA** (toca el botón de copiar, en la esquina del recuadro):
 
 ```text
-Lee mi perfil-de-voz.md de este proyecto. La idea de hoy del
+Lee el documento con mi perfil de voz que está en este
+proyecto (el que salió de la entrevista). La idea de hoy del
 calendario de 20 días es: "Agradece con números: a cuántos
 clientes atendiste, qué aprendiste y qué cambia en 2027."
 

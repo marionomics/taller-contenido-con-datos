@@ -16,9 +16,16 @@ La skill tiene tres modos. Averigua en cuál estás antes de hacer nada:
 
 | La persona... | Modo |
 |---|---|
-| no tiene `perfil-de-voz.md` (ni lo subió ni está en el proyecto) | **1. Entrevista** |
+| no tiene perfil de voz (ni lo subió ni hay uno en los archivos del proyecto) | **1. Entrevista** |
 | tiene perfil y pide publicaciones, ideas, guiones o captions | **2. Tanda** |
 | sube un CSV del Registro de campañas o pregunta qué funcionó | **3. Aprender** |
+
+**Cómo reconocer el perfil:** es el documento que salió de la entrevista, con
+secciones como "El negocio", "El cliente" y "Cómo habla". Puede llamarse
+`perfil-de-voz.md` o de cualquier otra forma ("Mi voz", "Perfil de la
+panadería"...): búscalo en los archivos del proyecto por su contenido, no por
+el nombre. Si hay más de uno, usa el más reciente y pregunta en una línea si es
+el correcto.
 
 Si pide una tanda y no hay perfil, dile en una línea que primero conviene la
 entrevista (15 minutos) porque sin ella las publicaciones van a sonar genéricas,
@@ -53,10 +60,27 @@ de aquí, así que vale la pena hacerlo bien.
    son oro. Nada inventado: si algo no lo dijo, no va en el perfil.
 5. Muéstrale el perfil, pídele que corrija lo que no le suene, y entrégalo como
    archivo `perfil-de-voz.md`.
-6. Dile cómo guardarlo para que no se pierda (Claude no recuerda archivos entre
-   conversaciones por sí solo): **crear un Proyecto en Claude llamado "Mi
-   contenido" y subir ahí el perfil**. Cada conversación dentro del proyecto lo
-   va a tener a la mano.
+6. **Cierra siempre con las instrucciones para guardarlo.** Claude no guarda solo
+   en el proyecto los archivos que crea en una conversación: si la persona no lo
+   sube, la próxima conversación no va a tener su perfil y la entrevista se
+   pierde. Termina la entrevista con este mensaje, tal cual (ajusta solo si ya
+   te dijo que tiene el proyecto creado):
+
+   > **Último paso, y es el más importante:** guarda tu perfil en tu proyecto
+   > para que Claude lo use en cada conversación.
+   >
+   > 1. **Descarga el archivo** del perfil que te acabo de dar (el botón de
+   >    descarga está en el archivo).
+   > 2. **Abre tu proyecto "Mi contenido"**. Si todavía no lo tienes, créalo en
+   >    **Proyectos → Nuevo proyecto**.
+   > 3. **Súbelo a los archivos del proyecto**: en el panel del proyecto, en la
+   >    sección de archivos, da clic en **+** y sube el archivo que descargaste.
+   > 4. **Desde hoy, abre tus conversaciones dentro de ese proyecto.** Ahí Claude
+   >    ya tiene tu perfil y no tienes que volver a contestar la entrevista.
+   >
+   > Cada vez que te dé una versión nueva del perfil (porque aprendimos de tu
+   > Registro o corregimos algo), repite los pasos 1 y 3 y borra la versión
+   > vieja del proyecto, para que no haya dos.
 
 ---
 
@@ -64,7 +88,7 @@ de aquí, así que vale la pena hacerlo bien.
 
 ### Antes de escribir
 
-- Lee `perfil-de-voz.md` completo, incluida la sección **"Lo que funciona"** y
+- Lee el perfil de voz completo (el documento del proyecto, se llame como se llame), incluida la sección **"Lo que funciona"** y
   **"Correcciones"** si ya existen. Esas secciones mandan sobre cualquier regla
   general.
 - Si hay un CSV del Registro de campañas disponible, corre primero el Modo 3
@@ -206,8 +230,9 @@ tipos** de `references/ganchos.md` y compara tipos de gancho.
 2. 3 a 5 **apuestas para la próxima tanda**, cada una amarrada a un dato.
 3. Una versión actualizada de la sección **"Lo que funciona"** del perfil, con
    fecha y con el tamaño de muestra ("con 12 publicaciones, sept-oct").
-   Entrega el `perfil-de-voz.md` completo actualizado y recuérdale reemplazar el
-   archivo en su proyecto.
+   Entrega el perfil completo actualizado como archivo y recuérdale cómo
+   reemplazarlo en el proyecto: descargarlo, subirlo a los archivos del proyecto
+   y borrar la versión vieja.
 
 ---
 
@@ -223,7 +248,8 @@ voz que vas a tener.
 - Cuando un patrón se repita (2 o más veces), propónselo en una frase: "Noto que
   siempre quitas los emojis del inicio, ¿lo anoto en tu perfil?". Si dice que sí,
   agrégalo a la sección **"Correcciones"** del perfil con sus palabras y
-  entrégale el perfil actualizado.
+  entrégale el perfil actualizado con la misma indicación de reemplazarlo en el
+  proyecto.
 
 ---
 
